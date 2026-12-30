@@ -1,0 +1,370 @@
+{
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "shots": [
+    {
+      "file": "01-mobile-title-v2.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "title",
+      "levelId": 1,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 3,
+        "total": 3
+      },
+      "crownsRemaining": 1,
+      "crownsTotal": 1,
+      "score": 0,
+      "shotsUsed": 0,
+      "stars": 0,
+      "phase": "idle",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 1.2272950417998552,
+      "drawCalls": 147,
+      "triangles": 273588,
+      "bodies": 28,
+      "canSplit": false,
+      "pixelRatio": 1.5,
+      "pixels": {
+        "luma": 141.39,
+        "std": 61.22,
+        "bright": 2662,
+        "orange": 20656,
+        "smoke": 29728
+      }
+    },
+    {
+      "file": "02-mobile-aiming-v2.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "play",
+      "levelId": 1,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 3,
+        "total": 3
+      },
+      "crownsRemaining": 1,
+      "crownsTotal": 1,
+      "score": 0,
+      "shotsUsed": 0,
+      "stars": 0,
+      "phase": "aim",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 2.0333468886835373,
+      "drawCalls": 148,
+      "triangles": 273634,
+      "bodies": 28,
+      "canSplit": false,
+      "pixelRatio": 1.5,
+      "pixels": {
+        "luma": 139.9,
+        "std": 57.04,
+        "bright": 3621,
+        "orange": 22520,
+        "smoke": 29627
+      }
+    },
+    {
+      "file": "03-mobile-impact-v2.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "play",
+      "levelId": 1,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 2,
+        "total": 3
+      },
+      "crownsRemaining": 0,
+      "crownsTotal": 1,
+      "score": 4911,
+      "shotsUsed": 1,
+      "stars": 0,
+      "phase": "settling",
+      "particles": {
+        "smoke": 49,
+        "fire": 19,
+        "embers": 154,
+        "debris": 372
+      },
+      "fps": 1.9413706075591421,
+      "drawCalls": 80,
+      "triangles": 147102,
+      "bodies": 13,
+      "canSplit": false,
+      "pixelRatio": 1.5,
+      "pixels": {
+        "luma": 146.18,
+        "std": 49.79,
+        "bright": 29865,
+        "orange": 7477,
+        "smoke": 19135
+      }
+    },
+    {
+      "file": "04-mobile-blast-v2.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "play",
+      "levelId": 4,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "fire",
+        "remaining": 2,
+        "total": 3
+      },
+      "crownsRemaining": 1,
+      "crownsTotal": 2,
+      "score": 6793,
+      "shotsUsed": 1,
+      "stars": 0,
+      "phase": "settling",
+      "particles": {
+        "smoke": 74,
+        "fire": 27,
+        "embers": 234,
+        "debris": 386
+      },
+      "fps": 1.367053998632946,
+      "drawCalls": 92,
+      "triangles": 155610,
+      "bodies": 7,
+      "canSplit": false,
+      "pixelRatio": 1.5,
+      "pixels": {
+        "luma": 146.22,
+        "std": 49.91,
+        "bright": 26559,
+        "orange": 18648,
+        "smoke": 21522
+      }
+    },
+    {
+      "file": "05-mobile-level-select-v2.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "select",
+      "levelId": 4,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "fire",
+        "remaining": 2,
+        "total": 3
+      },
+      "crownsRemaining": 0,
+      "crownsTotal": 2,
+      "score": 10493,
+      "shotsUsed": 1,
+      "stars": 3,
+      "phase": "idle",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 1.151012891407556,
+      "drawCalls": 117,
+      "triangles": 235044,
+      "bodies": 1,
+      "canSplit": false,
+      "pixelRatio": 1.5,
+      "pixels": {
+        "luma": 73.45,
+        "std": 44.55,
+        "bright": 6836,
+        "orange": 76,
+        "smoke": 97503
+      }
+    },
+    {
+      "file": "06-desktop-play-v2.png",
+      "width": 1280,
+      "height": 720,
+      "version": "2.0.0",
+      "screen": "play",
+      "levelId": 4,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 3,
+        "total": 3
+      },
+      "crownsRemaining": 2,
+      "crownsTotal": 2,
+      "score": 0,
+      "shotsUsed": 0,
+      "stars": 0,
+      "phase": "aim",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 0.6879471656463938,
+      "drawCalls": 149,
+      "triangles": 294566,
+      "bodies": 30,
+      "canSplit": false,
+      "pixelRatio": 1.5,
+      "pixels": {
+        "luma": 139.34,
+        "std": 48.47,
+        "bright": 539,
+        "orange": 4389,
+        "smoke": 38099
+      }
+    }
+  ],
+  "errors": {
+    "exceptions": [],
+    "console": [],
+    "log": [],
+    "failed": [],
+    "external": []
+  },
+  "checks": [
+    "桌面均衡档完整帧",
+    "01-mobile-title-v2.png 文件头、尺寸、亮度、粒子及整帧统计",
+    "02-mobile-aiming-v2.png 文件头、尺寸、亮度、粒子及整帧统计",
+    "03-mobile-impact-v2.png 文件头、尺寸、亮度、粒子及整帧统计",
+    "04-mobile-blast-v2.png 文件头、尺寸、亮度、粒子及整帧统计",
+    "05-mobile-level-select-v2.png 文件头、尺寸、亮度、粒子及整帧统计",
+    "06-desktop-play-v2.png 文件头、尺寸、亮度、粒子及整帧统计"
+  ],
+  "captureFrames": {
+    "impact": 121,
+    "blast": 120
+  },
+  "timing": {
+    "hz": 60,
+    "impact": 2.0166666666666666,
+    "blast": 2
+  },
+  "trials": [
+    {
+      "levelId": 1,
+      "frame": 108,
+      "particles": {
+        "smoke": 22,
+        "fire": 10,
+        "embers": 78,
+        "debris": 258
+      },
+      "luma": 150.75,
+      "std": 50.95,
+      "bright": 47915,
+      "orange": 11989,
+      "smoke": 5494
+    },
+    {
+      "levelId": 1,
+      "frame": 116,
+      "particles": {
+        "smoke": 46,
+        "fire": 20,
+        "embers": 156,
+        "debris": 342
+      },
+      "luma": 151.33,
+      "std": 51.23,
+      "bright": 52868,
+      "orange": 11138,
+      "smoke": 7636
+    },
+    {
+      "levelId": 1,
+      "frame": 121,
+      "particles": {
+        "smoke": 49,
+        "fire": 19,
+        "embers": 154,
+        "debris": 372
+      },
+      "luma": 146.18,
+      "std": 49.79,
+      "bright": 29865,
+      "orange": 7477,
+      "smoke": 19135
+    },
+    {
+      "levelId": 4,
+      "frame": 115,
+      "particles": {
+        "smoke": 69,
+        "fire": 30,
+        "embers": 234,
+        "debris": 388
+      },
+      "luma": 153.9,
+      "std": 51.59,
+      "bright": 73549,
+      "orange": 13935,
+      "smoke": 2735
+    },
+    {
+      "levelId": 4,
+      "frame": 120,
+      "particles": {
+        "smoke": 74,
+        "fire": 27,
+        "embers": 234,
+        "debris": 386
+      },
+      "luma": 146.22,
+      "std": 49.91,
+      "bright": 26559,
+      "orange": 18648,
+      "smoke": 21522
+    },
+    {
+      "levelId": 4,
+      "frame": 124,
+      "particles": {
+        "smoke": 78,
+        "fire": 24,
+        "embers": 230,
+        "debris": 372
+      },
+      "luma": 141.98,
+      "std": 49.05,
+      "bright": 8513,
+      "orange": 21758,
+      "smoke": 39401
+    }
+  ],
+  "counts": {
+    "exceptions": 0,
+    "console": 0,
+    "log": 0,
+    "failed": 0,
+    "external": 0
+  },
+  "durationMs": 24498
+}

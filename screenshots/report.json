@@ -1,0 +1,303 @@
+{
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "shots": [
+    {
+      "file": "01-mobile-title.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "title",
+      "levelId": 1,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 3,
+        "total": 3
+      },
+      "crownsRemaining": 1,
+      "crownsTotal": 1,
+      "score": 0,
+      "shotsUsed": 0,
+      "stars": 0,
+      "phase": "idle",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 0.8673026886383348,
+      "drawCalls": 147,
+      "triangles": 279252,
+      "bodies": 28,
+      "canSplit": false,
+      "pixelRatio": 1.5
+    },
+    {
+      "file": "02-mobile-aiming.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "play",
+      "levelId": 1,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 3,
+        "total": 3
+      },
+      "crownsRemaining": 1,
+      "crownsTotal": 1,
+      "score": 0,
+      "shotsUsed": 0,
+      "stars": 0,
+      "phase": "aim",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 2.112378538340437,
+      "drawCalls": 148,
+      "triangles": 279298,
+      "bodies": 28,
+      "canSplit": false,
+      "pixelRatio": 1.5
+    },
+    {
+      "file": "03-mobile-impact.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "play",
+      "levelId": 1,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 2,
+        "total": 3
+      },
+      "crownsRemaining": 1,
+      "crownsTotal": 1,
+      "score": 1681,
+      "shotsUsed": 1,
+      "stars": 0,
+      "phase": "settling",
+      "particles": {
+        "smoke": 22,
+        "fire": 10,
+        "embers": 47,
+        "debris": 258
+      },
+      "fps": 1.9755037537362683,
+      "drawCalls": 102,
+      "triangles": 169694,
+      "bodies": 18,
+      "canSplit": false,
+      "pixelRatio": 1.5
+    },
+    {
+      "file": "08-mobile-result.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "result",
+      "levelId": 1,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 2,
+        "total": 3
+      },
+      "crownsRemaining": 0,
+      "crownsTotal": 1,
+      "score": 8111,
+      "shotsUsed": 1,
+      "stars": 3,
+      "phase": "won",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 2.3132084196959206,
+      "drawCalls": 114,
+      "triangles": 240378,
+      "bodies": 3,
+      "canSplit": false,
+      "pixelRatio": 1.5
+    },
+    {
+      "file": "04-mobile-level-select.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "select",
+      "levelId": 1,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 2,
+        "total": 3
+      },
+      "crownsRemaining": 0,
+      "crownsTotal": 1,
+      "score": 8111,
+      "shotsUsed": 1,
+      "stars": 3,
+      "phase": "idle",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 2.278942570275746,
+      "drawCalls": 114,
+      "triangles": 240378,
+      "bodies": 3,
+      "canSplit": false,
+      "pixelRatio": 1.5
+    },
+    {
+      "file": "06-mobile-blast.png",
+      "width": 780,
+      "height": 1688,
+      "version": "2.0.0",
+      "screen": "play",
+      "levelId": 4,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "fire",
+        "remaining": 2,
+        "total": 3
+      },
+      "crownsRemaining": 1,
+      "crownsTotal": 2,
+      "score": 6793,
+      "shotsUsed": 1,
+      "stars": 0,
+      "phase": "settling",
+      "particles": {
+        "smoke": 69,
+        "fire": 30,
+        "embers": 141,
+        "debris": 388
+      },
+      "fps": 2.3391812865497075,
+      "drawCalls": 92,
+      "triangles": 158494,
+      "bodies": 7,
+      "canSplit": false,
+      "pixelRatio": 1.5
+    },
+    {
+      "file": "05-desktop-play.png",
+      "width": 1280,
+      "height": 720,
+      "version": "2.0.0",
+      "screen": "play",
+      "levelId": 4,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 3,
+        "total": 3
+      },
+      "crownsRemaining": 2,
+      "crownsTotal": 2,
+      "score": 0,
+      "shotsUsed": 0,
+      "stars": 0,
+      "phase": "aim",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 0.9659969087653958,
+      "drawCalls": 149,
+      "triangles": 300230,
+      "bodies": 30,
+      "canSplit": false,
+      "pixelRatio": 1.5
+    },
+    {
+      "file": "07-desktop-level-select.png",
+      "width": 1280,
+      "height": 720,
+      "version": "2.0.0",
+      "screen": "select",
+      "levelId": 4,
+      "quality": "balanced",
+      "muted": false,
+      "ammo": {
+        "current": "boulder",
+        "remaining": 3,
+        "total": 3
+      },
+      "crownsRemaining": 2,
+      "crownsTotal": 2,
+      "score": 0,
+      "shotsUsed": 0,
+      "stars": 0,
+      "phase": "idle",
+      "particles": {
+        "smoke": 0,
+        "fire": 0,
+        "embers": 0,
+        "debris": 0
+      },
+      "fps": 1.1114816049205296,
+      "drawCalls": 149,
+      "triangles": 300230,
+      "bodies": 30,
+      "canSplit": false,
+      "pixelRatio": 1.5
+    }
+  ],
+  "errors": {
+    "exceptions": [],
+    "console": [],
+    "log": [],
+    "failed": [],
+    "external": []
+  },
+  "checks": [
+    "胜利解锁、星数和锁定按钮",
+    "三档画质及静音开关",
+    "散石飞行窗口",
+    "弹药耗尽",
+    "图鉴第二章",
+    "360 宽度控件与中文排版",
+    "390 宽度控件与中文排版",
+    "430 宽度控件与中文排版",
+    "1280 宽度控件与中文排版",
+    "单指回拖取消",
+    "单指松手发射",
+    "用户手势后开启音频并静音",
+    "普通模式取消静音与鼠标发射",
+    "暂停切换画质并重绘",
+    "暂停重玩与键盘发射",
+    "普通模式通关写入存档",
+    "离线单文件启动与首关试射"
+  ],
+  "counts": {
+    "exceptions": 0,
+    "console": 0,
+    "log": 0,
+    "failed": 0,
+    "external": 0
+  },
+  "durationMs": 32488
+}
